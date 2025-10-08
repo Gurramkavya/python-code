@@ -1,0 +1,16 @@
+#add()
+#remove()
+#discard()
+#update()
+s1={1,2,3.5,65,43}
+s1.add(100)
+s1.add(1)
+print(s1)
+s1.remove(100)
+print(s1)
+#s1.remove(100) #keyerror
+s1.discard(100)
+s1.discard(2)
+print(s1)
+s1.update({1,2,3})
+print(s1)
